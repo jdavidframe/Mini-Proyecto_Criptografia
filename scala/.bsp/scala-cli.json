@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "/nix/store/j2nq9yr234a68gk86ad4hg158cfn4685-scala-cli-1.14.0/bin/scala-cli",
+    "bsp",
+    "--json-options",
+    "/home/jesudavi/Documents/uni-programacion/3-ciclo/prog-fr/Actividades/Talleres/Taller_MiniProyecto/scala/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "/home/jesudavi/Documents/uni-programacion/3-ciclo/prog-fr/Actividades/Talleres/Taller_MiniProyecto/scala/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "/home/jesudavi/Documents/uni-programacion/3-ciclo/prog-fr/Actividades/Talleres/Taller_MiniProyecto/scala/.scala-build/ide-envs.json",
+    "/home/jesudavi/Documents/uni-programacion/3-ciclo/prog-fr/Actividades/Talleres/Taller_MiniProyecto/scala/Criptografia.scala"
+  ],
+  "version": "1.14.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
